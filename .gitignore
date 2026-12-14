@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.log
+*.sql
+/includes/config.php
+/uploads/logos/**
+/uploads/profiles/**
+/uploads/resumes/**
+/uploads/submissions/**
+!/uploads/logos/.htaccess
+!/uploads/profiles/.htaccess
+!/uploads/resumes/.htaccess
+!/uploads/submissions/.htaccess
